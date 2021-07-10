@@ -4,4 +4,4 @@ Database of the segmentation of the liver competition 2007 (SLIVER07). The goal 
 
 **Perform the [pipeline](https://github.com/RuslanKosarev/StatisticalShapeModeling/wiki/Pipeline) using the [config ini file](https://github.com/RuslanKosarev/StatisticalShapeModeling/blob/master/Modules/Configs/config.ini) to build a shape model** 
 
-The built shape model of human liver is available by the [link](https://github.com/sMedX/StatisticalShapeModeling/releases/tag/v1.0)
+The built shape model of human liver is available by the [link](https://github.com/RuslanKosarev/StatisticalShapeModeling/releases/tag/v1.0)
