@@ -14,8 +14,8 @@ The 3D Image Reconstruction for Comparison of Algorithm Database is a database i
 Build statismo from the [repository](https://github.com/statismo/statismo).
 Buidling and installation of this project is done using the standard CMake workflow.
 
-## Workflow
-The step-by-step [workflow](https://github.com/sMedX/StatisticalShapeModeling/wiki/Workflow-to-build-statistical-shape-model) for statistical shape modeling of anatomical structures has been described.
+## Pipeline
+The step-by-step [pipeline](https://github.com/RuslanKosarev/StatisticalShapeModeling/wiki/Pipeline) for statistical shape modeling of anatomical structures has been described.
 
 ## Examples
 [Shape model of human liver](https://github.com/sMedX/StatisticalShapeModeling/wiki/Shape-model-of-human-liver)
