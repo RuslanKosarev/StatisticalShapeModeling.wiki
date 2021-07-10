@@ -33,4 +33,4 @@ ssm-cross-validation --config config.ini
 ssm-specificity  --config config.ini
 ```
 
-The built shape model of human liver is available by the [link](https://github.com/RuslanKosarev/StatisticalShapeModeling/releases/tag/v1.0)
+**The built shape model of human liver is available by the [link](https://github.com/RuslanKosarev/StatisticalShapeModeling/releases/tag/v1.0)**
